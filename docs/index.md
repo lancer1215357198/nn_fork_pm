@@ -4,50 +4,41 @@ title: 主页
 
 欢迎使用神经网络文档，该页面包含所有内容的索引。
 
-* [__入门__](#primary)
-* [__感知__](#perception)
-* [__规划__](#planning)
-* [__控制__](#control)
+## 目录
+
+- [入门](#入门)
+- [感知](#感知)
+- [规划](#规划)
+- [控制](#控制)
 
 ---
 
-## 入门 <span id="primary"></span>
+## 入门
 
-[__热身__](warmup.md) — 入门热身示例
-
-[__线性回归__](linear_regression.md)
-
-[__softmax回归__](softmax_regression.md)
-
-[__支持向量机__](svm.md)
-
-[__简单神经网络__](simple_nn.md)
-
-[__卷积神经网络__](CNN.md)
-
-[__循环神经网络__](RNN.md)
-
-[__注意力机制__](attention.md)
-
-[__高斯混合__](gaussian_mixture.md)
-
-[__受限玻尔兹曼机__](RBM.md)
-
-[__强化学习__](RL.md)
+- [热身](warmup.md) — 入门热身示例
+- [线性回归](linear_regression.md) — 线性回归基础
+- [softmax回归](softmax_regression.md) — 多分类回归
+- [支持向量机](svm.md) — SVM分类器
+- [简单神经网络](simple_nn.md) — 基础神经网络
+- [卷积神经网络](CNN.md) — CNN架构
+- [循环神经网络](RNN.md) — RNN序列处理
+- [注意力机制](attention.md) — Attention机制
+- [高斯混合](gaussian_mixture.md) — GMM模型
+- [受限玻尔兹曼机](RBM.md) — RBM生成模型
+- [强化学习](RL.md) — RL算法
 
 ---
-## 感知 <span id="perception"></span>
 
-[__carla_CAM__](./carla_CAM/README.md) - 使用类激活映射测试卷积神经网络
+## 感知
 
-[__目标检测__](./test/object_detection.md) - 目标检测与危险评估
+- [carla_CAM](./carla_CAM/README.md) — 使用类激活映射测试卷积神经网络
+- [目标检测](./test/object_detection.md) — 目标检测与危险评估
+- 跟踪 — 目标跟踪算法
 
-[__跟踪__](#tracking) 
+## 规划
 
-## 规划 <span id="planning"></span>
+- 导航 — 路径规划算法
 
-[__导航__](#navigation)
+## 控制
 
-## 控制  <span id="control"></span>
-
-[PID](#pid)
+- PID — PID控制器
